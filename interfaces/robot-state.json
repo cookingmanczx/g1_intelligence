@@ -1,0 +1,118 @@
+{
+  "$defs": {
+    "Pose": {
+      "properties": {
+        "frame_id": {
+          "title": "Frame Id",
+          "type": "string"
+        },
+        "x_m": {
+          "title": "X M",
+          "type": "number"
+        },
+        "y_m": {
+          "title": "Y M",
+          "type": "number"
+        },
+        "yaw_rad": {
+          "title": "Yaw Rad",
+          "type": "number"
+        }
+      },
+      "required": [
+        "frame_id",
+        "x_m",
+        "y_m",
+        "yaw_rad"
+      ],
+      "title": "Pose",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "protocol": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Protocol",
+      "type": "string"
+    },
+    "robot_id": {
+      "title": "Robot Id",
+      "type": "string"
+    },
+    "at": {
+      "format": "date-time",
+      "title": "At",
+      "type": "string"
+    },
+    "online": {
+      "title": "Online",
+      "type": "boolean"
+    },
+    "emergency_stop": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Emergency Stop"
+    },
+    "motion_authority": {
+      "enum": [
+        "unknown",
+        "denied",
+        "granted"
+      ],
+      "title": "Motion Authority",
+      "type": "string"
+    },
+    "map_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Map Version"
+    },
+    "pose": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Pose"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "point_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Point Id"
+    }
+  },
+  "required": [
+    "robot_id",
+    "at",
+    "online",
+    "emergency_stop",
+    "motion_authority",
+    "map_version",
+    "pose",
+    "point_id"
+  ],
+  "title": "RobotState",
+  "type": "object"
+}

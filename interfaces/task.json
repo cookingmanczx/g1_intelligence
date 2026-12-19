@@ -1,0 +1,75 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "protocol": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Protocol",
+      "type": "string"
+    },
+    "request_id": {
+      "format": "uuid",
+      "title": "Request Id",
+      "type": "string"
+    },
+    "tour_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "title": "Tour Id",
+      "type": "string"
+    },
+    "issued_at": {
+      "format": "date-time",
+      "title": "Issued At",
+      "type": "string"
+    },
+    "ttl_ms": {
+      "maximum": 30000,
+      "minimum": 100,
+      "title": "Ttl Ms",
+      "type": "integer"
+    },
+    "map_version": {
+      "maxLength": 80,
+      "title": "Map Version",
+      "type": "string"
+    },
+    "intent": {
+      "enum": [
+        "navigate",
+        "start",
+        "pause",
+        "resume",
+        "end",
+        "narrate",
+        "action",
+        "stop"
+      ],
+      "title": "Intent",
+      "type": "string"
+    },
+    "target": {
+      "anyOf": [
+        {
+          "maxLength": 80,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Target"
+    }
+  },
+  "required": [
+    "request_id",
+    "tour_id",
+    "issued_at",
+    "ttl_ms",
+    "map_version",
+    "intent"
+  ],
+  "title": "Task",
+  "type": "object"
+}

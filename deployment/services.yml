@@ -1,0 +1,12 @@
+services:
+  ollama:
+    image: ollama/ollama
+    ports: ["127.0.0.1:11435:11434"]
+    volumes: ["models:/root/.ollama"]
+  searxng:
+    image: searxng/searxng
+    ports: ["127.0.0.1:18888:8080"]
+    volumes:
+      - ../runtime/searxng/settings.yml:/etc/searxng/settings.yml:ro
+volumes:
+  models: {}

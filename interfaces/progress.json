@@ -1,0 +1,70 @@
+{
+  "properties": {
+    "protocol": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Protocol",
+      "type": "string"
+    },
+    "request_id": {
+      "format": "uuid",
+      "title": "Request Id",
+      "type": "string"
+    },
+    "tour_id": {
+      "title": "Tour Id",
+      "type": "string"
+    },
+    "at": {
+      "format": "date-time",
+      "title": "At",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "accepted",
+        "running",
+        "paused",
+        "done",
+        "cancelled",
+        "expired",
+        "rejected",
+        "failed"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "fraction": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Fraction",
+      "type": "number"
+    },
+    "error_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error Code"
+    },
+    "simulated": {
+      "title": "Simulated",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "request_id",
+    "tour_id",
+    "at",
+    "status",
+    "fraction",
+    "simulated"
+  ],
+  "title": "Progress",
+  "type": "object"
+}

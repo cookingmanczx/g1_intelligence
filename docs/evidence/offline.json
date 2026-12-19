@@ -1,0 +1,125 @@
+{
+  "utc": "2026-12-09T03:46:41.687108+00:00",
+  "mode": "offline",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dependencies": {
+    "fastapi": "0.141.1",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "pydantic": "2.13.4",
+    "uvicorn": "0.52.1",
+    "httpx": "0.28.1",
+    "pypdf": "6.21.4",
+    "python-docx": "1.2.0"
+  },
+  "counts": {
+    "PASS": 8,
+    "FAIL": 0,
+    "SKIP": 9
+  },
+  "tests": [
+    {
+      "test": "tests.test_acceptance.Offline.test_asr_real",
+      "status": "SKIP",
+      "details": "缺少中文语料 ASR_TEST_WAV、ASR_REFERENCE 和模型",
+      "ms": 0.05
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_documents",
+      "status": "PASS",
+      "details": "",
+      "ms": 156.7
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_face_authorized_samples",
+      "status": "SKIP",
+      "details": "缺少获授权的同人两图、陌生人图及权重",
+      "ms": 0.03
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_face_consent",
+      "status": "PASS",
+      "details": "",
+      "ms": 0.55
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_image_match_and_unknown",
+      "status": "PASS",
+      "details": "",
+      "ms": 17.98
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_knowledge_versions",
+      "status": "PASS",
+      "details": "",
+      "ms": 1.74
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_python_target",
+      "status": "SKIP",
+      "details": "当前 Python 3.12.16，目标 3.10 待复测",
+      "ms": 0.02
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_ros",
+      "status": "SKIP",
+      "details": "未加载 ROS2 Humble",
+      "ms": 0.09
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_search_llm_contract_and_disconnect",
+      "status": "PASS",
+      "details": "",
+      "ms": 519.39
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_tts_real",
+      "status": "SKIP",
+      "details": "未安装 espeak-ng",
+      "ms": 0.13
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_video",
+      "status": "PASS",
+      "details": "",
+      "ms": 277.78
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_wake_text",
+      "status": "PASS",
+      "details": "",
+      "ms": 0.05
+    },
+    {
+      "test": "tests.test_acceptance.Offline.test_wav_gate_vad",
+      "status": "PASS",
+      "details": "",
+      "ms": 0.46
+    },
+    {
+      "test": "tests.test_field.Field.test_camera",
+      "status": "SKIP",
+      "details": "未配置 USB 摄像头 G1_USB_TEST，例如 usb:0",
+      "ms": 0.02
+    },
+    {
+      "test": "tests.test_field.Field.test_microphone_and_speaker",
+      "status": "SKIP",
+      "details": "未启用实际录音和播音设备测试",
+      "ms": 0.01
+    },
+    {
+      "test": "tests.test_field.Field.test_optional_llm_live",
+      "status": "SKIP",
+      "details": "未提供已启动的推理服务 TEST_LLM_BASE 和 LLM_MODEL",
+      "ms": 0.01
+    },
+    {
+      "test": "tests.test_field.Field.test_optional_search_live",
+      "status": "SKIP",
+      "details": "未提供支持 JSON 的 SearXNG 服务 TEST_SEARCH_URL",
+      "ms": 0.01
+    }
+  ]
+}

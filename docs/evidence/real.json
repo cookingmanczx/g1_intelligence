@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-09T03:46:15.511537+00:00",
+  "mode": "real",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dependencies": {
+    "fastapi": "0.141.1",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "pydantic": "2.13.4",
+    "uvicorn": "0.52.1",
+    "httpx": "0.28.1",
+    "pypdf": "6.21.4",
+    "python-docx": "1.2.0"
+  },
+  "counts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "SKIP": 1
+  },
+  "tests": [
+    {
+      "test": "real.hardware_acceptance",
+      "status": "SKIP",
+      "details": "REAL_LOCKED，尚未接入机器人和三方调度"
+    }
+  ]
+}

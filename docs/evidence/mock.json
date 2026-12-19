@@ -1,0 +1,83 @@
+{
+  "utc": "2026-12-09T03:46:13.519304+00:00",
+  "mode": "mock",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dependencies": {
+    "fastapi": "0.141.1",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "pydantic": "2.13.4",
+    "uvicorn": "0.52.1",
+    "httpx": "0.28.1",
+    "pypdf": "6.21.4",
+    "python-docx": "1.2.0"
+  },
+  "counts": {
+    "PASS": 10,
+    "FAIL": 0,
+    "SKIP": 0
+  },
+  "tests": [
+    {
+      "test": "tests.test_business.Mock.test_config_and_api",
+      "status": "PASS",
+      "details": "",
+      "ms": 40.2
+    },
+    {
+      "test": "tests.test_business.Mock.test_illegal_requests",
+      "status": "PASS",
+      "details": "",
+      "ms": 18.61
+    },
+    {
+      "test": "tests.test_business.Mock.test_intents",
+      "status": "PASS",
+      "details": "",
+      "ms": 27.78
+    },
+    {
+      "test": "tests.test_business.Mock.test_mock_speech_chain_and_echo",
+      "status": "PASS",
+      "details": "",
+      "ms": 524.26
+    },
+    {
+      "test": "tests.test_business.Mock.test_multimodal_chain",
+      "status": "PASS",
+      "details": "",
+      "ms": 242.79
+    },
+    {
+      "test": "tests.test_business.Mock.test_person_greeting_mock",
+      "status": "PASS",
+      "details": "",
+      "ms": 3.52
+    },
+    {
+      "test": "tests.test_business.Mock.test_progress_pause_resume_stop",
+      "status": "PASS",
+      "details": "",
+      "ms": 26.23
+    },
+    {
+      "test": "tests.test_business.Mock.test_qa_api",
+      "status": "PASS",
+      "details": "",
+      "ms": 20.87
+    },
+    {
+      "test": "tests.test_business.Mock.test_real_gate",
+      "status": "PASS",
+      "details": "",
+      "ms": 30.06
+    },
+    {
+      "test": "tests.test_business.Mock.test_task_authority_replay",
+      "status": "PASS",
+      "details": "",
+      "ms": 30.98
+    }
+  ]
+}

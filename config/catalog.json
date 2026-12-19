@@ -1,0 +1,14 @@
+{
+  "map_version": "demo-v1",
+  "points": {
+    "青铜鼎": "exhibit-ding",
+    "展厅入口": "entrance"
+  },
+  "narrations": {
+    "青铜鼎": "请看鼎的三足和双耳。这件展品用于演示青铜器的造型。"
+  },
+  "actions": {
+    "挥手": "wave",
+    "问候": "greet"
+  }
+}
